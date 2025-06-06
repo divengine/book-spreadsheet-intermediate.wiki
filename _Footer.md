@@ -1,5 +1,3 @@
----
-
 📘 Part of the AbacusCI Spreadsheet Track  
 💡 Learn more at [abacusci.com](https://abacusci.com) • GitHub: [@abacusci](https://github.com/abacusci)
 
