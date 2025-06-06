@@ -1,7 +1,7 @@
 # 📊 Spreadsheet Intermediate
 
 ## 🔰 Start Here
-- [Advanced Cell Formatting](./Advanced-Formatting)
+- [Advanced Cell Formatting](./1.-🎨-Advanced-Cell-Formatting)
 - [Conditional Formatting Rules](./Conditional-Formatting)
 - [Using Data Validation](./Data-Validation)
 - [Working with Multiple Sheets](./Multiple-Sheets)
