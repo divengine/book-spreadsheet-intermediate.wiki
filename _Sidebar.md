@@ -4,7 +4,7 @@
 - [Advanced Cell Formatting](./1.-🎨-Advanced-Cell-Formatting)
 - [Conditional Formatting Rules](./Conditional-Formatting)
 - [Using Data Validation](./Data-Validation)
-- [Working with Multiple Sheets](./Multiple-Sheets)
+- [Working with Multiple Sheets](./Working-with-Multiple-Sheets)
 - [Lookup Functions](./Lookup-Functions)
 - [Named Ranges](./Named-Ranges)
 
