@@ -1,7 +1,6 @@
-# 📊 Spreadsheet Intermediate
+# 📊 Divengine Book Spreadsheet Intermediate
 
-Welcome to the **Spreadsheet Intermediate** book of Abacus Computing Institute.
-
+Welcome to the **Spreadsheet Intermediate** book
 This guide builds on the basics of spreadsheets and helps you develop advanced skills for organizing, analyzing, and managing structured data more effectively.
 
 ---
